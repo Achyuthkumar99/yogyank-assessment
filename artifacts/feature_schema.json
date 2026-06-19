@@ -1,0 +1,82 @@
+{
+  "model_features": [
+    "district",
+    "land_area_acres",
+    "crop_type",
+    "historical_repayment_score",
+    "irrigation_type",
+    "land_ownership",
+    "soil_type",
+    "sales_channel",
+    "annual_income_inr",
+    "liability_ratio_pct",
+    "rainfall_deviation_pct",
+    "ndvi_score"
+  ],
+  "numeric_features": [
+    "land_area_acres",
+    "historical_repayment_score",
+    "annual_income_inr",
+    "liability_ratio_pct",
+    "rainfall_deviation_pct",
+    "ndvi_score"
+  ],
+  "categorical_features": [
+    "district",
+    "crop_type",
+    "irrigation_type",
+    "land_ownership",
+    "soil_type",
+    "sales_channel"
+  ],
+  "excluded_columns": [
+    "application_year",
+    "defaulted_in_next_12_months",
+    "farmer_id",
+    "pm_kisan_status",
+    "target_entitlement_score"
+  ],
+  "policy_inputs": [
+    "pm_kisan_status"
+  ],
+  "label": "target_entitlement_score",
+  "preprocessed_feature_names": [
+    "num__land_area_acres",
+    "num__historical_repayment_score",
+    "num__annual_income_inr",
+    "num__liability_ratio_pct",
+    "num__rainfall_deviation_pct",
+    "num__ndvi_score",
+    "cat__district_Balasore",
+    "cat__district_Bhadrak",
+    "cat__district_Cuttack",
+    "cat__district_Ganjam",
+    "cat__district_Mayurbhanj",
+    "cat__district_Puri",
+    "cat__crop_type_Cotton",
+    "cat__crop_type_Maize",
+    "cat__crop_type_Millets",
+    "cat__crop_type_Rice",
+    "cat__crop_type_Soybean",
+    "cat__crop_type_Sugarcane",
+    "cat__crop_type_Wheat",
+    "cat__irrigation_type_Irrigated",
+    "cat__irrigation_type_Rainfed",
+    "cat__land_ownership_Owned",
+    "cat__land_ownership_Tenant",
+    "cat__soil_type_Alluvial",
+    "cat__soil_type_Black",
+    "cat__soil_type_Clay Loam",
+    "cat__soil_type_Laterite",
+    "cat__soil_type_Red",
+    "cat__soil_type_Sandy Loam",
+    "cat__sales_channel_APMC",
+    "cat__sales_channel_Contract Buyer",
+    "cat__sales_channel_FPO",
+    "cat__sales_channel_Local Trader"
+  ],
+  "missing_value_strategy": {
+    "numeric": "median (fit on train only)",
+    "categorical": "most_frequent (fit on train only)"
+  }
+}

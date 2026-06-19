@@ -1,0 +1,44 @@
+[
+  {
+    "farmer_id": "F00011",
+    "application_year": 2024,
+    "base_model_score": 820.68,
+    "final_entitlement_score": 670.68,
+    "reason_codes": [
+      "POLICY_PM_KISAN_PENALTY",
+      "REPAYMENT_HISTORY_WEAK"
+    ]
+  },
+  {
+    "farmer_id": "F00014",
+    "application_year": 2024,
+    "base_model_score": 761.82,
+    "final_entitlement_score": 761.82,
+    "reason_codes": [
+      "DEBT_BURDEN_HIGH"
+    ]
+  },
+  {
+    "farmer_id": "F00016",
+    "application_year": 2024,
+    "base_model_score": 776.24,
+    "final_entitlement_score": 626.24,
+    "reason_codes": [
+      "POLICY_PM_KISAN_PENALTY"
+    ]
+  },
+  {
+    "farmer_id": "F00018",
+    "application_year": 2024,
+    "base_model_score": 828.92,
+    "final_entitlement_score": 828.92,
+    "reason_codes": []
+  },
+  {
+    "farmer_id": "F00021",
+    "application_year": 2024,
+    "base_model_score": 803.2,
+    "final_entitlement_score": 803.2,
+    "reason_codes": []
+  }
+]

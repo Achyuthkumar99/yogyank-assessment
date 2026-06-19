@@ -1,0 +1,14 @@
+{
+  "engine": "Yogyank",
+  "artifact_version": "0.1.0",
+  "created_at_utc": "2026-06-19T07:39:42.174409+00:00",
+  "random_state": 42,
+  "model_type": "XGBRegressor",
+  "validation_strategy": "temporal_holdout_year_2024",
+  "policy_rules": {
+    "pm_kisan_no_penalty": 150.0
+  },
+  "data_path": "farmer_scoring_sample_yogyank_round1.csv",
+  "train_rows": 3606,
+  "holdout_rows": 1394
+}

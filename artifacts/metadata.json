@@ -1,7 +1,7 @@
 {
   "engine": "Yogyank",
   "artifact_version": "0.1.0",
-  "created_at_utc": "2026-06-19T07:39:42.174409+00:00",
+  "created_at_utc": "2026-06-19T07:48:25.402440+00:00",
   "random_state": 42,
   "model_type": "XGBRegressor",
   "validation_strategy": "temporal_holdout_year_2024",
